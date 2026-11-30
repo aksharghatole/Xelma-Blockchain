@@ -8,6 +8,8 @@
 
 > A trustless, transparent, and decentralized prediction market for XLM price movements built on Stellar blockchain using Soroban smart contracts.
 
+> **Testnet and virtual-token notice:** Xelma is currently aimed at Stellar Testnet use. vXLM is a virtual testing token, not XLM, and has no redemption value. Testnet XLM also has no real-world monetary value.
+
 ---
 
 ## 🎯 What is Xelma?
