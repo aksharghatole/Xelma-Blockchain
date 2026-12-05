@@ -1,9 +1,9 @@
 # Xelma - Decentralized XLM Price Prediction Market
 
-[![CI](https://github.com/TevaLabs/Xelma-Blockchain/actions/workflows/ci.yml/badge.svg)](https://github.com/TevaLabs/Xelma-Blockchain/actions/workflows/ci.yml)
+[![CI](https://github.com/aksharghatole/Xelma-Blockchain/actions/workflows/ci.yml/badge.svg)](https://github.com/aksharghatole/Xelma-Blockchain/actions/workflows/ci.yml)
 [![Rust](https://img.shields.io/badge/Rust-1.94.0-orange.svg)](https://www.rust-lang.org/)
 [![Soroban](https://img.shields.io/badge/Soroban-23.5.3-blue.svg)](https://soroban.stellar.org/)
-[![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)]()
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > A trustless, transparent, and decentralized prediction market for XLM price movements built on Stellar blockchain using Soroban smart contracts.
